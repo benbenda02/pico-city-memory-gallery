@@ -27,5 +27,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "pico-city-memory-gallery"
+rootProject.name = "CityMemoryGallery"
 include(":app")
